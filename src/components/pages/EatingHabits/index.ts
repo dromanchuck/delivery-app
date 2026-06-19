@@ -1,0 +1,1 @@
+export { EatingHabits } from './EatingHabits';

@@ -1,0 +1,1 @@
+export { EcoGameCircleProgress } from './EcoGameCircleProgress';

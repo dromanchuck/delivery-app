@@ -1,0 +1,1 @@
+export { TouchableOpacity } from './TouchableOpacity';

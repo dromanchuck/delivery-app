@@ -1,0 +1,1 @@
+export { AmountOfGuestsMenu } from './AmountOfGuestsMenu';

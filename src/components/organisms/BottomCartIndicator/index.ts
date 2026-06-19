@@ -1,0 +1,1 @@
+export { BottomCartIndicator } from './BottomCartIndicator';

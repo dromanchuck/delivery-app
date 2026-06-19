@@ -1,0 +1,11 @@
+export { providers } from './ProvidersMock';
+export { products, foundProviders } from './ProductsMock';
+export { addProductsMock } from './AddProductsMock';
+export { nutritionValuesMock, nutritionIndicatorsMock } from './NutritionValuesMock';
+export { ProductOptionsMock } from './ProductOptionsMock';
+export { habitsDataMock } from './HabitsDataMock';
+export { paymentsDataMock } from './PaymentsDataMock';
+export { messagesDataMock } from './MessagesDataMock';
+export { ratedProductsMock } from './RatedProductsMock';
+export { rateProductsMock } from './RateProductsMock';
+export { ordersMock } from './OrdersMock';

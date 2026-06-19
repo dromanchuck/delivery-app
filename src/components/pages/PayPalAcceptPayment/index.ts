@@ -1,0 +1,1 @@
+export { PayPalAcceptPayment } from './PayPalAcceptPayment';

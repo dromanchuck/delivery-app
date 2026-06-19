@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="181" viewBox="0 0 375 181" fill="none">
+<rect width="375" height="181" fill="#EEE8D8"/>
+<path d="M0 181H375V179.825H0V181Z" fill="#D5CEBD"/>
+<rect x="16" y="16" width="56" height="56" rx="28" fill="#DFDACA"/>
+<rect x="88" y="16" width="107" height="20" fill="#DFDACA"/>
+<rect x="303" y="16" width="56" height="20" fill="#DFDACA"/>
+<rect width="79" height="24" transform="translate(88 48)" fill="#DFDACA"/>
+<rect width="43" height="24" transform="translate(316 48)" fill="#DFDACA"/>
+<rect x="88" y="80" width="178" height="20" fill="#DFDACA"/>
+<rect width="344" height="48" transform="translate(16 116)" fill="#DFDACA"/>
+</svg>

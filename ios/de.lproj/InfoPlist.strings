@@ -1,0 +1,13 @@
+/* 
+  InfoPlist.strings
+  delivery-app
+
+  Created by Arateg on 7/9/20.
+  Copyright © 2020 Facebook. All rights reserved.
+*/
+
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Diese App verwendet deinen Standort um Shops in deiner Umgebung zu finden und dich zum ausgewählten Shop zu navigieren.";
+"NSLocationAlwaysUsageDescription" = "Diese App verwendet deinen Standort um Shops in deiner Umgebung zu finden und dich zum ausgewählten Shop zu navigieren.";
+"NSLocationWhenInUseUsageDescription" = "Diese App verwendet deinen Standort um Shops in deiner Umgebung zu finden und dich zum ausgewählten Shop zu navigieren.";
+"NSPhotoLibraryUsageDescription" = "Um dein Profilfoto auszuwählen und hochzuladen, bitte gewähre den Zugang zu deinen Fotos.";
+"NSCameraUsageDescription" = "Um dein Profilfoto auszuwählen und hochzuladen, bitte gewähre den Zugang zu deinen Fotos.";

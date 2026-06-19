@@ -1,0 +1,1 @@
+export { RecommendBanner } from './RecommendBanner';

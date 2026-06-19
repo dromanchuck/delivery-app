@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "5487098551",
+    "firebase_url": "https://delivery-app-xyz.firebaseio.com",
+    "project_id": "delivery-app-xyz",
+    "storage_bucket": "delivery-app-xyz.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:5487098551:android:7f8ccefcd3a934fefbab32",
+        "android_client_info": {
+          "package_name": "com.delivery-app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "5487098551-e41r95v5jftg9eee5lm6t0b4o1s82old.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.delivery-app",
+            "certificate_hash": "8cc6b68a677ee96887217b1e644acaadb387c698"
+          }
+        },
+        {
+          "client_id": "5487098551-tdqvca51rahrgp1ag8tegbu3mdna3ib3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcaM1epJ2uBf6QAkOGNW87S5_Cg8ODwUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "5487098551-iencuno5not0gm103nv9vk4utjid22h7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "5487098551-u6m9ds75f8g8fq4ekkad8h0hv65k8hu9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.delivery-app.client-dev"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

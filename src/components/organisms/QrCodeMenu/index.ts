@@ -1,0 +1,1 @@
+export { QrCodeMenu } from './QrCodeMenu';

@@ -1,0 +1,1 @@
+export { StatusUserActivation } from './StatusUserActivation';

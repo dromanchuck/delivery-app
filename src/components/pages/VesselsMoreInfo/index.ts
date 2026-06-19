@@ -1,0 +1,1 @@
+export { VesselsMoreInfo } from './VesselsMoreInfo';

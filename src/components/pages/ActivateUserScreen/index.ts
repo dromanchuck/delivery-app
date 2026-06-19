@@ -1,0 +1,1 @@
+export { ActivateUserScreen } from './ActivateUserScreen';

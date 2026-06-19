@@ -1,0 +1,63 @@
+import { all } from 'redux-saga/effects';
+
+import {
+  authSaga,
+  providersSaga,
+  filtersSaga,
+  productItemSaga,
+  userSaga,
+  forgotPasswordSaga,
+  cartSaga,
+  paymentsSaga,
+  socialAuth,
+  ordersSaga,
+  pushNotificationsSaga,
+  messagesSaga,
+  recommendProviderSaga,
+  complaintSaga,
+  mapSaga,
+  providersByPolygonSaga,
+  closestProvidersSaga,
+  productsSaga,
+  searchProvidersSaga,
+  nutritionsSettingsSaga,
+  couponsSaga,
+  userRatingsSaga,
+  userFavoritesSaga,
+  providersBySlugSaga,
+  notificationsSaga,
+  vesselsSaga,
+} from './sagas';
+
+export function* rootSaga() {
+  try {
+    yield all([
+      authSaga(),
+      providersSaga(),
+      filtersSaga(),
+      productItemSaga(),
+      userSaga(),
+      forgotPasswordSaga(),
+      cartSaga(),
+      paymentsSaga(),
+      socialAuth(),
+      ordersSaga(),
+      pushNotificationsSaga(),
+      messagesSaga(),
+      recommendProviderSaga(),
+      complaintSaga(),
+      mapSaga(),
+      providersByPolygonSaga(),
+      closestProvidersSaga(),
+      productsSaga(),
+      searchProvidersSaga(),
+      nutritionsSettingsSaga(),
+      couponsSaga(),
+      userRatingsSaga(),
+      userFavoritesSaga(),
+      providersBySlugSaga(),
+      notificationsSaga(),
+      vesselsSaga(),
+    ]);
+  } catch (e) {}
+}

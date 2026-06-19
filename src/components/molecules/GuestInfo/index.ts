@@ -1,0 +1,1 @@
+export { GuestInfo } from './GuestInfo';

@@ -1,0 +1,39 @@
+{
+  "presets": ["module:metro-react-native-babel-preset", "module:react-native-dotenv"],
+  "plugins": [
+    ["babel-plugin-inline-import", { "extensions": [".svg"] }],
+    [
+      "module-resolver",
+      {
+        "alias": {
+          "atoms": "./src/components/atoms",
+          "atoms/*": "./src/components/atoms/*",
+          "assets": "./src/assets",
+          "assets/*": "./src/assets/*",
+          "pages": "./src/components/pages",
+          "pages/*": "./src/components/pages/*",
+          "core": "./src/core",
+          "core/*": "./src/core/*",
+          "helpers": "./src/helpers",
+          "helpers/*": "./src/helpers/*",
+          "services": "./src/services",
+          "services/*": "./src/services/*",
+          "molecules": "./src/components/molecules",
+          "molecules/*": "./src/components/molecules/*",
+          "organisms": "./src/components/organisms",
+          "organisms/*": "./src/components/organisms/*",
+          "mock": "./src/mock",
+          "selectors": "./src/core/selectors",
+          "navigation": "./src/navigation",
+          "hooks": "./src/hooks",
+          "selectors/*": "./src/core/selectors/*",
+          "navigation/*": "./src/navigation/*",
+          "hooks/*": "./src/hooks/*",
+          "context": "./src/context",
+          "context/*": "./src/context/*"
+        }
+      }
+    ],
+    "react-native-reanimated/plugin"
+  ]
+}

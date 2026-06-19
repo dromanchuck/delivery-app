@@ -1,0 +1,16 @@
+<svg width="344" height="196" viewBox="0 0 344 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="56" height="56" rx="28" fill="#DFDACA"/>
+<rect x="72" width="125" height="24" fill="#DFDACA"/>
+<rect width="91" height="24" transform="translate(72 30)" fill="#DFDACA"/>
+<rect width="112" height="24" transform="translate(179 30)" fill="#DFDACA"/>
+<rect x="72" y="60" width="62" height="20" fill="#DFDACA"/>
+<rect x="142" y="60" width="62" height="20" fill="#DFDACA"/>
+<rect x="212" y="60" width="62" height="20" fill="#DFDACA"/>
+<rect x="282" y="60" width="62" height="20" fill="#DFDACA"/>
+<rect x="72" y="104" width="115" height="20" fill="#DFDACA"/>
+<rect width="48" height="20" transform="matrix(-1 0 0 1 344 104)" fill="#DFDACA"/>
+<rect x="72" y="140" width="91" height="20" fill="#DFDACA"/>
+<rect width="48" height="20" transform="matrix(-1 0 0 1 344 140)" fill="#DFDACA"/>
+<rect x="72" y="176" width="115" height="20" fill="#DFDACA"/>
+<rect width="48" height="20" transform="matrix(-1 0 0 1 344 176)" fill="#DFDACA"/>
+</svg>

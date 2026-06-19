@@ -1,0 +1,1 @@
+export { NutritionStatRow } from './NutritionStatRow';

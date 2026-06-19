@@ -1,0 +1,1 @@
+export { ProviderInfoIcon } from './ProviderInfoIcon';

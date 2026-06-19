@@ -1,0 +1,1 @@
+export { RatingProductCard } from './RatingProductCard';

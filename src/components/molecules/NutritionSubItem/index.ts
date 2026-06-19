@@ -1,0 +1,1 @@
+export { NutritionSubItem } from './NutritionSubItem';

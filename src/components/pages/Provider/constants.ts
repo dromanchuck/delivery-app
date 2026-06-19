@@ -1,0 +1,4 @@
+export const PROVIDER_IMAGE_HEIGHT = 280;
+export const SMALL_HEADER_HEIGHT = 87;
+export const DESCRIPTION_OFFSET = 60;
+export const CATEGORY_DESCRIPTION = 100;

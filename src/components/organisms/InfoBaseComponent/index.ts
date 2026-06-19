@@ -1,0 +1,1 @@
+export { InfoBaseComponent } from './InfoBaseComponent';
